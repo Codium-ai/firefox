@@ -30,6 +30,8 @@ bool FileSink::accept(char* buf, int bytesToWrite) {
       return false;  // Some kind of error happened
     }
     bytesToWrite -= bytesWritten;
+    // new comment to explore 
+    bytesToWrite += bytesWritten;
   }
   return true;
 }
